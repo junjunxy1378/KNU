@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개인정보처리방침 — KNU Lecture Advisor</title>
+<style>
+  :root { --ink:#1d1d1f; --body:#6e6e73; --mute:#86868b; --hairline:#d2d2d7; --canvas:#fff; --soft:#f5f5f7; --link:#0066cc; }
+  html,body { margin:0; background:var(--canvas); color:var(--ink);
+    font-family:-apple-system,"SF Pro Text","Apple SD Gothic Neo","Helvetica Neue",Helvetica,"Noto Sans KR",Arial,sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:48px 22px 88px; font-size:17px; line-height:1.6; }
+  h1 { font-size:34px; line-height:1.25; font-weight:600; letter-spacing:-0.374px; margin:0 0 8px; }
+  h2 { font-size:21px; font-weight:600; margin:40px 0 8px; padding-top:16px; border-top:1px solid var(--hairline); }
+  p, li { margin:0 0 10px; }
+  .eyebrow { font-size:12px; font-weight:600; letter-spacing:-0.12px; color:var(--body); margin-bottom:8px; }
+  .meta { color:var(--body); font-size:15px; }
+  .card { background:var(--soft); border-radius:12px; padding:15px 22px; margin:12px 0; }
+  table { width:100%; border-collapse:collapse; font-size:15px; margin:12px 0; }
+  th { text-align:left; font-size:12px; font-weight:600; color:var(--body); background:var(--soft); padding:8px 11px; }
+  td { padding:9px 11px; border-bottom:1px solid var(--hairline); vertical-align:top; }
+  a { color:var(--link); text-decoration:none; } a:hover { text-decoration:underline; }
+  .footer { margin-top:44px; padding-top:11px; border-top:1px solid var(--hairline); font-size:12px; color:var(--mute); }
+  .en { color:var(--body); font-size:15px; }
+</style>
+</head>
+<body>
+<main>
+<div class="eyebrow">KNU Lecture Advisor · 개인정보처리방침</div>
+<h1>개인정보처리방침</h1>
+<p class="meta">시행일 2026년 10월 12일 · 운영자 곽준성(공주대학교 교수) · 문의 <a href="mailto:junjunxy1378@gmail.com">junjunxy1378@gmail.com</a></p>
+
+<div class="card">
+<p><b>한 줄 요약.</b> KNU Lecture Advisor는 교수자가 자신의 수업에서 퀴즈를 내고, 응답을 모아, 학생마다 맞춤 학습 보고서를 만들어 전달하기 위해 교수자 본인의 컴퓨터에서 실행하는 도구입니다. 데이터는 교수자의 컴퓨터에만 저장되며, 외부 서버에 보관하지 않고, 판매하거나 광고에 쓰지 않습니다.</p>
+</div>
+
+<h2>1. 이 도구는 무엇인가</h2>
+<p>KNU Lecture Advisor(이하 "도구")는 공주대학교 곽준성 교수가 담당 강의의 학습 피드백을 위해 만든 비상업용 소프트웨어입니다. 교수자가 Google 계정으로 로그인해 Google Forms, Google Classroom, Google Drive에 접근하도록 허용하면, 도구는 다음 일을 합니다.</p>
+<ul>
+<li>강의 개념에 맞춘 퀴즈를 Google Forms로 만듭니다.</li>
+<li>학생이 제출한 퀴즈 응답을 읽어 채점하고, 개념별 이해도를 계산합니다.</li>
+<li>학생마다 1쪽 학습 보고서(현재 수준, 다시 볼 개념, 재시험 문항)를 만들어 Google Classroom 또는 Google Drive로 그 학생에게만 전달합니다.</li>
+</ul>
+
+<h2>2. 접근하는 Google 데이터와 용도</h2>
+<table>
+<thead><tr><th>Google 서비스 · 권한 범위</th><th>무엇을</th><th>왜</th></tr></thead>
+<tbody>
+<tr><td>Google Forms<br><code>forms.body</code>, <code>forms.responses.readonly</code></td><td>도구가 만든 퀴즈 Forms의 문항과 응답(응답자 이메일, 학번 문항, 선택한 보기)</td><td>퀴즈 생성, 응답 수집과 채점</td></tr>
+<tr><td>Google Classroom<br><code>classroom.courses.readonly</code>, <code>classroom.rosters.readonly</code>, <code>classroom.profile.emails</code>, <code>classroom.coursework.students</code>, <code>classroom.courseworkmaterials</code></td><td>교수자의 수업 목록, 수강생 명단과 이메일, 과제·자료 게시</td><td>퀴즈 과제 게시, 학생별 보고서를 그 학생에게만 배정</td></tr>
+<tr><td>Google Drive<br><code>drive.file</code></td><td>도구가 직접 만든 파일(퀴즈 Forms, 보고서 PDF)만</td><td>보고서 저장과 학생 개별 공유</td></tr>
+</tbody>
+</table>
+<p>도구는 교수자의 다른 Drive 파일, 메일, 연락처에는 접근하지 않습니다. Classroom 성적부에 점수를 쓰지 않습니다.</p>
+
+<h2>3. 수집하는 개인정보</h2>
+<ul>
+<li><b>학생:</b> 학번, 이름, 학교 이메일(수강생 명단), 퀴즈 응답과 제출 시각, 그로부터 계산한 개념별 이해도와 학습 보고서.</li>
+<li><b>교수자:</b> Google 계정 이메일과 OAuth 접근 토큰(교수자 컴퓨터에만 저장).</li>
+</ul>
+<p>학생에게는 학기 첫 주에 수집 항목·목적·보관 기간을 별도 고지문으로 안내하고, 보고서 수신을 원하지 않는 학생은 거부할 수 있습니다. 거부해도 수업·성적에 불이익이 없습니다.</p>
+
+<h2>4. 저장 위치와 보호</h2>
+<ul>
+<li>모든 데이터는 <b>교수자 개인 컴퓨터의 로컬 폴더</b>에 저장됩니다. 도구는 자체 서버나 데이터베이스를 운영하지 않습니다.</li>
+<li>OAuth 토큰은 교수자 컴퓨터의 접근 제한된 폴더에 저장되며, 코드 저장소에는 포함되지 않도록 자동 검사가 걸려 있습니다.</li>
+<li>Google에 저장되는 것은 Google Forms(퀴즈·응답)와 Google Drive(보고서 PDF)뿐이며, Google 자체의 보안과 개인정보 정책을 따릅니다.</li>
+</ul>
+
+<h2>5. 제3자 제공과 AI 서비스 이용</h2>
+<p>개인정보를 판매하거나 광고 목적으로 쓰지 않으며, 법령상 요구되는 경우를 제외하고 제3자에게 제공하지 않습니다. 다만 보고서 문장을 작성·검토하기 위해 아래 AI 서비스를 이용합니다.</p>
+<table>
+<thead><tr><th>서비스</th><th>보내는 것</th><th>보내지 않는 것</th></tr></thead>
+<tbody>
+<tr><td>Anthropic Claude (Claude Code)</td><td>강의 슬라이드 텍스트, 퀴즈 문항, 학생의 응답과 이해도 요약, 보고서 초안</td><td>—</td></tr>
+<tr><td>OpenAI Codex (교차 검토)</td><td>퀴즈 문항, 강의 슬라이드 텍스트, 이름·학번을 뺀 보고서 설명문</td><td>학생 이름, 학번, 이메일, 응답 원본</td></tr>
+</tbody>
+</table>
+<p>이들 서비스는 각사의 API 데이터 정책을 따르며, 전송한 내용을 모델 학습에 쓰지 않는 조건의 계정을 사용합니다.</p>
+
+<h2>6. Google API 서비스 사용자 데이터 정책 준수</h2>
+<p class="en">KNU Lecture Advisor's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy#additional_requirements_for_specific_api_scopes" target="_blank" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+<p>도구가 Google API로 받은 정보의 이용과 다른 앱으로의 전송은 Google API 서비스 사용자 데이터 정책(제한적 사용 요건 포함)을 따릅니다. 구체적으로, Google 사용자 데이터는 위 1절의 기능 제공에만 쓰고, 광고에 쓰지 않으며, 사람이 읽는 경우는 교수자 본인이 수업 운영을 위해 보는 때와 보안·법적 의무가 있는 때뿐입니다.</p>
+
+<h2>7. 보관 기간과 삭제</h2>
+<ul>
+<li>학생 데이터는 해당 학기 종료 후 <b>6개월</b> 이내에 삭제합니다(성적 이의 신청 기간 고려). 그 전이라도 학생이 요청하면 지체 없이 삭제합니다.</li>
+<li>교수자는 Google 계정 설정 → 보안 → "타사 앱 및 서비스"에서 언제든 도구의 접근 권한을 취소할 수 있습니다. 취소하면 도구는 더 이상 Google 데이터에 접근하지 못합니다.</li>
+<li>삭제 요청과 문의: <a href="mailto:junjunxy1378@gmail.com">junjunxy1378@gmail.com</a></li>
+</ul>
+
+<h2>8. 정보주체의 권리</h2>
+<p>학생과 교수자는 자신에 관한 정보의 열람, 정정, 삭제, 처리 정지를 요청할 수 있습니다. 요청은 위 이메일로 받으며, 10일 이내에 처리 결과를 알려 드립니다.</p>
+
+<h2>9. 변경</h2>
+<p>이 방침이 바뀌면 이 페이지에 시행일과 함께 게시합니다. 중요한 변경은 수업 공지로도 알립니다.</p>
+
+<div class="footer">KNU Lecture Advisor · 운영자 곽준성 · 공주대학교 · 이 도구는 교육 목적의 비상업용 소프트웨어입니다. <a href="terms.html">서비스 약관</a></div>
+</main>
+</body>
+</html>
